@@ -1,0 +1,5 @@
+=== v13.2 · 2026-12-14 ===
+- Actualizaciones Hanita: ahora la ROM se actualiza sola desde Ajustes, sin borrar datos
+- FPS Engine 2: responde al instante cuando tocas la pantalla
+- FPS Engine 2: entiende cuándo el límite es la GPU y no calienta la CPU de más
+

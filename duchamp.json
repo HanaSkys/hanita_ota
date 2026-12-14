@@ -1,0 +1,19 @@
+{
+  "response": [
+    {
+      "filename": "crDroidAndroid-17.0-20261214-duchamp-v13.2.zip",
+      "download": "https://sourceforge.net/projects/ota-crdroid/files/duchamp/crDroidAndroid-17.0-20261214-duchamp-v13.2.zip/download",
+      "timestamp": 1797215596,
+      "sha256": "f6e20dcaceb590e21ecb5cc589762bbe63ee5733110553c44fe592d9f5997769",
+      "size": 2126773278,
+      "version": "13.2",
+      "buildtype": "Unofficial",
+      "maintainer": "HanaSkys",
+      "device": "duchamp",
+      "oem": "Xiaomi",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 37,
+      "telegram": "https://t.me/duchamp_by_hsk"
+    }
+  ]
+}
