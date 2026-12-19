@@ -1,4 +1,7 @@
 === v13.2 · 2026-12-19 ===
+- Beta:13.2.1
+
+=== v13.2 · 2026-12-19 ===
 - Render Boost: Nuevo limite desbloqueado para mayor rendimiento
 
 === v13.2 · 2026-12-19 ===
