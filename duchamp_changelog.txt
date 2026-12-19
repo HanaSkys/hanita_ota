@@ -1,4 +1,9 @@
 === v13.2 · 2026-12-19 ===
+- Render Boost: el kernel da prioridad a los hilos que mueven tu juego (más fluidez en Balance y Extremo)
+- Hanita Mods: nuevo inicio, consejos y categorías en vivo
+- Game Space: ajustes en 4 pestañas, más fáciles de usar
+
+=== v13.2 · 2026-12-19 ===
 Actualizaciones Hanita: Nuevo GameSpace 2.0 y cambios menores de rendimiento
 
 === v13.2 · 2026-12-14 ===
