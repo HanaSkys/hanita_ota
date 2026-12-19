@@ -1,3 +1,6 @@
+=== v13.2 · 2026-12-19 ===
+Actualizaciones Hanita: Nuevo GameSpace 2.0 y cambios menores de rendimiento
+
 === v13.2 · 2026-12-14 ===
 - Actualizaciones Hanita: ahora la ROM se actualiza sola desde Ajustes, sin borrar datos
 - FPS Engine 2: responde al instante cuando tocas la pantalla
