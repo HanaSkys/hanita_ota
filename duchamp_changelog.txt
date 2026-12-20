@@ -1,3 +1,10 @@
+=== v13.2 · 2026-12-20 ===
+- Render Boost: el kernel da prioridad a los hilos que mueven tu juego
+- FPS Engine 3.3: distingue los bajones propios del juego de los causados por el ahorro, sin perder el ahorro
+- FPS Engine: ya no se confunde al cerrar o salir del juego
+- Hanita Mods y Game Space: nuevo diseño
+- Kernel Actualizado: 6.1.195
+
 === v13.2 · 2026-12-19 ===
 - Beta:13.2.1
 
