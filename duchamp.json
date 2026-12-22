@@ -1,11 +1,11 @@
 {
   "response": [
     {
-      "filename": "crDroidAndroid-17.0-20261220-duchamp-v13.2.zip",
-      "download": "https://github.com/HanaSkys/hanita_ota/releases/download/duchamp-v13.2-20261220/crDroidAndroid-17.0-20261220-duchamp-v13.2.zip",
-      "timestamp": 1797735620,
-      "sha256": "c664a4ceaeb6850db3b450235f941a9357b7efb0c3770234b101e0779aba6edd",
-      "size": 2126998367,
+      "filename": "crDroidAndroid-17.0-20261221-duchamp-v13.2.zip",
+      "download": "https://github.com/HanaSkys/hanita_ota/releases/download/duchamp-v13.2-20261221/crDroidAndroid-17.0-20261221-duchamp-v13.2.zip",
+      "timestamp": 1797895632,
+      "sha256": "9e83d5266a817331fefc0d932bf78e1eeda58987e16966299b32035d25d879bb",
+      "size": 2127055223,
       "version": "13.2",
       "buildtype": "Unofficial",
       "maintainer": "HanaSkys",

@@ -1,3 +1,9 @@
+=== v13.2 · 2026-12-21 ===
+- Game Space: la barra lateral ahora es más delgada y se atenúa sola mientras juegas
+- Game Space: puedes deslizar la barra hacia arriba o abajo para ponerla a tu gusto
+- Game Space: el monitor de FPS/temperatura/consumo se puede mover a cualquier parte de la pantalla (mantén presionado «Monitor» en el panel)
+- Game Space: el monitor recuerda su posición en horizontal y en vertical
+
 === v13.2 · 2026-12-20 ===
 - Render Boost: el kernel da prioridad a los hilos que mueven tu juego
 - FPS Engine 3.3: distingue los bajones propios del juego de los causados por el ahorro, sin perder el ahorro
